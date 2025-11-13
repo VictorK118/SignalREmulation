@@ -1,0 +1,11 @@
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\bin\Debug\net8.0\nginx.deps.json
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\bin\Debug\net8.0\nginx.dll
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\bin\Debug\net8.0\nginx.pdb
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.GeneratedMSBuildEditorConfig.editorconfig
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.AssemblyInfoInputs.cache
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.AssemblyInfo.cs
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.csproj.CoreCompileInputs.cache
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.dll
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\refint\nginx.dll
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\nginx.pdb
+D:\RiderProjects\SignaREmulation\SignaREmulation\nginx\obj\Debug\net8.0\ref\nginx.dll

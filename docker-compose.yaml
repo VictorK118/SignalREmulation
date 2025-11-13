@@ -1,0 +1,31 @@
+﻿version: '3.8'
+
+services:
+  nginx:
+    build: ./nginx
+    ports:
+      - "8080:80"
+    depends_on:
+      - notificationservice
+    networks:
+      - microservices-network
+    restart: unless-stopped
+
+  notificationservice:
+    build: ./NotificationService
+    deploy:
+      replicas: 3
+    networks:
+      - microservices-network
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+networks:
+  microservices-network:
+    driver: bridge

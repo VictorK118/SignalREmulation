@@ -1,0 +1,57 @@
+# This is a generated file. Not intended for manual editing.
+version: "3.8"
+services:
+  nginx:
+    build:
+      context: "D:\\RiderProjects\\SignaREmulation\\SignaREmulation"
+      dockerfile: "nginx/Dockerfile"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/nginx.dll"
+    environment:
+      DOTNET_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "nginx:dev"
+    ports: []
+    volumes:
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation\\nginx:/app:rw"
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation:/src:rw"
+    - "C:\\Users\\usr01\\.nuget\\packages:/root/.nuget/packages"
+    working_dir: "/app"
+  servicea:
+    build:
+      context: "D:\\RiderProjects\\SignaREmulation\\SignaREmulation\\ServiceA"
+      dockerfile: "Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/ServiceA.dll"
+    environment:
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "servicea:dev"
+    ports: []
+    volumes:
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation\\ServiceA:/app:rw"
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation:/src:rw"
+    - "C:\\Users\\usr01\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"
+  serviceb:
+    build:
+      context: "D:\\RiderProjects\\SignaREmulation\\SignaREmulation\\ServiceB"
+      dockerfile: "Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/ServiceB.dll"
+    environment:
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "serviceb:dev"
+    ports: []
+    volumes:
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation\\ServiceB:/app:rw"
+    - "D:\\RiderProjects\\SignaREmulation\\SignaREmulation:/src:rw"
+    - "C:\\Users\\usr01\\.nuget\\packages:/home/app/.nuget/packages"
+    working_dir: "/app"
